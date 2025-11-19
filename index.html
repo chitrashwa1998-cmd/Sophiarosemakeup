@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sophia Rose - Professional Makeup Artist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Sophia Rose</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Sophia Rose</h1>
+            <p class="hero-tagline">Bridal • Party • Editorial Makeup</p>
+            <a href="#portfolio" class="btn-primary">View Portfolio</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello! I'm Sophia Rose, a professional makeup artist with over 8 years of experience in transforming beauty visions into reality. My passion for makeup artistry began at a young age, and today I specialize in creating stunning looks for life's most important moments.</p>
+                    <p>From intimate gatherings to grand celebrations, I bring expertise in bridal, editorial, and fashion makeup. My approach combines classic techniques with modern trends to enhance your natural beauty while ensuring you feel confident and radiant.</p>
+                    <p>I believe that makeup is an art form that celebrates individuality. Every face tells a unique story, and my mission is to highlight your best features while maintaining authenticity. Whether it's your wedding day, a photoshoot, or a special event, I'm dedicated to making you look and feel absolutely beautiful.</p>
+                    
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <h3>Specializations</h3>
+                            <ul>
+                                <li>Bridal Makeup</li>
+                                <li>Editorial & Fashion Makeup</li>
+                                <li>Party & Event Makeup</li>
+                                <li>HD & Airbrush Makeup</li>
+                                <li>Photoshoot Makeup</li>
+                            </ul>
+                        </div>
+                        <div class="detail-item">
+                            <h3>Certifications</h3>
+                            <ul>
+                                <li>Advanced Bridal Makeup Certification</li>
+                                <li>Professional Airbrush Techniques</li>
+                                <li>Fashion & Editorial Makeup Course</li>
+                                <li>HD Makeup Specialist</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Services</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💍</div>
+                    <h3>Bridal Makeup</h3>
+                    <p>Complete bridal package including trial session, wedding day makeup, and touch-up assistance</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Party Makeup</h3>
+                    <p>Glamorous looks for parties, celebrations, and special occasions that last all night</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>Editorial / Fashion Makeup</h3>
+                    <p>High-fashion editorial looks for photoshoots, runway, and fashion events</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Photoshoot Makeup</h3>
+                    <p>Camera-ready makeup perfect for professional photography and videography sessions</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👁️</div>
+                    <h3>Lashes & Extensions</h3>
+                    <p>Premium eyelash application and extensions for enhanced, dramatic eyes</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💇</div>
+                    <h3>Hair Styling</h3>
+                    <p>Professional hair styling including updos, curls, and contemporary hairstyles</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👗</div>
+                    <h3>Saree Draping</h3>
+                    <p>Expert traditional and modern saree draping styles for all occasions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Portfolio</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="bridal">Bridal</button>
+                <button class="filter-btn" data-filter="before-after">Before & After</button>
+                <button class="filter-btn" data-filter="editorial">Editorial</button>
+                <button class="filter-btn" data-filter="party">Party</button>
+            </div>
+
+            <div class="portfolio-gallery">
+                <div class="gallery-item" data-category="bridal">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500" alt="Bridal Makeup 1">
+                    <div class="gallery-overlay">
+                        <h4>Classic Bridal Look</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bridal">
+                    <img src="https://images.unsplash.com/photo-1594552072238-8c78f9c7c0e2?w=500" alt="Bridal Makeup 2">
+                    <div class="gallery-overlay">
+                        <h4>Modern Bridal Elegance</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bridal">
+                    <img src="https://images.unsplash.com/photo-1595475884562-073c32f675b3?w=500" alt="Bridal Makeup 3">
+                    <div class="gallery-overlay">
+                        <h4>Glamorous Bride</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="editorial">
+                    <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=500" alt="Editorial Makeup 1">
+                    <div class="gallery-overlay">
+                        <h4>Editorial Fashion</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="editorial">
+                    <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=500" alt="Editorial Makeup 2">
+                    <div class="gallery-overlay">
+                        <h4>High Fashion Editorial</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="party">
+                    <img src="https://images.unsplash.com/photo-1583001308108-c577dea8a2f7?w=500" alt="Party Makeup 1">
+                    <div class="gallery-overlay">
+                        <h4>Party Glam</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="party">
+                    <img src="https://images.unsplash.com/photo-1516914943479-89db7d9ae7f2?w=500" alt="Party Makeup 2">
+                    <div class="gallery-overlay">
+                        <h4>Night Out Look</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="before-after">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500" alt="Transformation 1">
+                    <div class="gallery-overlay">
+                        <h4>Beautiful Transformation</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="transformations" class="transformations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Before & After Transformations</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="transformations-grid">
+                <div class="transformation-item">
+                    <h3>Bridal Transformation</h3>
+                    <p>A stunning bridal makeover featuring natural glam with soft, romantic tones</p>
+                    <div class="slider-container">
+                        <div class="before-after-slider" data-slider="1">
+                            <div class="slider-image before">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600" alt="Before">
+                            </div>
+                            <div class="slider-image after">
+                                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600" alt="After">
+                            </div>
+                            <div class="slider-handle">
+                                <div class="slider-line"></div>
+                                <div class="slider-button">
+                                    <span>⇄</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-item">
+                    <h3>Party Glam Makeover</h3>
+                    <p>Bold and glamorous party makeup with dramatic eyes and flawless finish</p>
+                    <div class="slider-container">
+                        <div class="before-after-slider" data-slider="2">
+                            <div class="slider-image before">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600" alt="Before">
+                            </div>
+                            <div class="slider-image after">
+                                <img src="https://images.unsplash.com/photo-1583001308108-c577dea8a2f7?w=600" alt="After">
+                            </div>
+                            <div class="slider-handle">
+                                <div class="slider-line"></div>
+                                <div class="slider-button">
+                                    <span>⇄</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-item">
+                    <h3>Editorial Excellence</h3>
+                    <p>High-fashion editorial look with creative contouring and bold lips</p>
+                    <div class="slider-container">
+                        <div class="before-after-slider" data-slider="3">
+                            <div class="slider-image before">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600" alt="Before">
+                            </div>
+                            <div class="slider-image after">
+                                <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=600" alt="After">
+                            </div>
+                            <div class="slider-handle">
+                                <div class="slider-line"></div>
+                                <div class="slider-button">
+                                    <span>⇄</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client Testimonials</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="testimonial-carousel">
+                <button class="carousel-btn prev" aria-label="Previous testimonial">‹</button>
+                <div class="testimonial-track">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-image">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150" alt="Emily Johnson">
+                        </div>
+                        <p class="testimonial-text">"Sophia did my bridal makeup and I couldn't have been happier! She listened to exactly what I wanted and made me feel like a princess on my wedding day. The makeup lasted perfectly through tears, dancing, and all the emotions. Highly recommend!"</p>
+                        <h4 class="testimonial-name">Emily Johnson</h4>
+                        <p class="testimonial-role">Bride</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-image">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150" alt="Priya Sharma">
+                        </div>
+                        <p class="testimonial-text">"I've worked with Sophia for multiple photoshoots and she's absolutely amazing! Her attention to detail is impeccable, and she knows exactly how to make makeup camera-ready. Professional, talented, and a joy to work with."</p>
+                        <h4 class="testimonial-name">Priya Sharma</h4>
+                        <p class="testimonial-role">Fashion Model</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-image">
+                            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=150" alt="Jessica Martinez">
+                        </div>
+                        <p class="testimonial-text">"Sophia transformed me for my best friend's wedding! I felt so confident and beautiful. She took the time to understand my style and skin type, creating a look that was perfect for me. I received so many compliments!"</p>
+                        <h4 class="testimonial-name">Jessica Martinez</h4>
+                        <p class="testimonial-role">Party Guest</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-image">
+                            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=150" alt="Sarah Williams">
+                        </div>
+                        <p class="testimonial-text">"Working with Sophia was an absolute dream! She's not just talented but also incredibly warm and professional. My makeup for the gala was flawless and lasted the entire evening. I've found my go-to makeup artist!"</p>
+                        <h4 class="testimonial-name">Sarah Williams</h4>
+                        <p class="testimonial-role">Event Attendee</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-image">
+                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150" alt="Amanda Chen">
+                        </div>
+                        <p class="testimonial-text">"Sophia did makeup for my entire bridal party and everyone looked stunning! She managed to give each person a unique look that suited them perfectly while keeping everything cohesive. True artistry and professionalism!"</p>
+                        <h4 class="testimonial-name">Amanda Chen</h4>
+                        <p class="testimonial-role">Bride</p>
+                    </div>
+                </div>
+                <button class="carousel-btn next" aria-label="Next testimonial">›</button>
+            </div>
+            
+            <div class="carousel-dots"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p><a href="tel:+1234567890">+1 (234) 567-8900</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <p><a href="https://wa.me/1234567890" target="_blank">Message on WhatsApp</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:sophia.rose@makeup.com">sophia.rose@makeup.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Los Angeles, California</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sophia Rose Makeup Artistry. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close">&times;</button>
+        <button class="lightbox-prev">‹</button>
+        <button class="lightbox-next">›</button>
+        <img src="" alt="" class="lightbox-image">
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
