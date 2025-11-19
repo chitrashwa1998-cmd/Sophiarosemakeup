@@ -1,0 +1,59 @@
+Build a complete, responsive Makeup Artist Portfolio Website using ONLY HTML, CSS, and JavaScript. 
+Do NOT use any backend, do NOT use frameworks, and do NOT use external libraries. This must be a pure front-end project.
+
+The website should contain the following exact sections:
+
+1. Hero Section:
+   - Fullscreen background image of makeup work.
+   - Makeup artist name in large bold text.
+   - Short tagline like “Bridal • Party • Editorial Makeup”.
+   - One button only: “View Portfolio”.
+   - NO “Book Appointment” button.
+
+2. About Me Section:
+   - 4–6 line professional bio.
+   - Makeup experience details.
+   - Specializations (Bridal, Editorial, Party, HD Makeup, etc.)
+   - Certifications (optional).
+
+3. Services Section:
+   - Cards or list showing the services:
+       * Bridal Makeup
+       * Party Makeup
+       * Editorial / Fashion Makeup
+       * Photoshoot Makeup
+       * Add-ons (Lashes, Hair Styling, Saree Draping)
+   - No pricing needed.
+
+4. Portfolio Gallery Section:
+   - Categorized gallery:
+       * Bridal Gallery
+       * Before–After Gallery
+       * Editorial/Fashion Gallery
+       * Party Makeup Gallery
+   - Clicking images should open a lightbox preview (JS only).
+
+5. Before–After Transformation Section:
+   - Include before–after sliders using pure JavaScript.
+   - Each slider with a title and short description.
+
+6. Testimonials Section:
+   - A simple carousel or grid of client reviews.
+   - Each review includes client name/photo and 2–4 lines of feedback.
+
+7. Contact Section (VERY IMPORTANT — FOLLOW EXACTLY):
+   - This should ONLY display the makeup artist’s contact information.
+   - NO contact form, no message box, no booking section.
+   - Include:
+       * Phone number
+       * WhatsApp link
+       * Email
+       * City/Location
+   - Just display this information cleanly.
+
+General Requirements:
+- Use only HTML, CSS, and JavaScript.
+- Make the site fully responsive for mobile, tablet, and desktop.
+- Use clean modern UI with smooth transitions.
+- No frameworks, no backend, no external libraries.
+- All files should be in the project: index.html, style.css, script.js.
