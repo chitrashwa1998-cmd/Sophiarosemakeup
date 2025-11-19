@@ -76,6 +76,11 @@ function initLightbox() {
     const nextBtn = document.querySelector('.lightbox-next');
     const galleryItems = document.querySelectorAll('.gallery-item');
     
+    if (!lightbox || !lightboxImage || !closeBtn || !prevBtn || !nextBtn) {
+        console.warn('Lightbox elements not found');
+        return;
+    }
+    
     let currentIndex = 0;
     let visibleImages = [];
 
@@ -97,7 +102,10 @@ function initLightbox() {
         const caption = item.querySelector('.gallery-overlay h4');
 
         lightboxImage.src = img.src;
-        lightboxCaption.textContent = caption ? caption.textContent : '';
+        lightboxImage.alt = img.alt;
+        if (lightboxCaption) {
+            lightboxCaption.textContent = caption ? caption.textContent : '';
+        }
         lightbox.classList.add('active');
         document.body.style.overflow = 'hidden';
     }
@@ -150,14 +158,30 @@ function initBeforeAfterSliders() {
     sliders.forEach(slider => {
         const handle = slider.querySelector('.slider-handle');
         const afterImage = slider.querySelector('.slider-image.after');
+        
+        if (!handle || !afterImage) {
+            console.warn('Slider elements not found');
+            return;
+        }
+        
         let isDragging = false;
+        let currentSlider = null;
 
-        function updateSlider(e) {
-            const rect = slider.getBoundingClientRect();
+        handle.style.left = '50%';
+        afterImage.style.clipPath = 'inset(0 0 0 50%)';
+
+        function updateSlider(e, targetSlider) {
+            if (!targetSlider) return;
+            
+            const rect = targetSlider.getBoundingClientRect();
             let x;
 
             if (e.type.includes('touch')) {
-                x = e.touches[0].clientX - rect.left;
+                if (e.touches && e.touches.length > 0) {
+                    x = e.touches[0].clientX - rect.left;
+                } else {
+                    return;
+                }
             } else {
                 x = e.clientX - rect.left;
             }
@@ -165,33 +189,43 @@ function initBeforeAfterSliders() {
             let percentage = (x / rect.width) * 100;
             percentage = Math.max(0, Math.min(100, percentage));
 
-            handle.style.left = percentage + '%';
-            afterImage.style.clipPath = `inset(0 0 0 ${percentage}%)`;
+            const sliderHandle = targetSlider.querySelector('.slider-handle');
+            const sliderAfter = targetSlider.querySelector('.slider-image.after');
+            
+            if (sliderHandle && sliderAfter) {
+                sliderHandle.style.left = percentage + '%';
+                sliderAfter.style.clipPath = `inset(0 0 0 ${percentage}%)`;
+            }
         }
 
         function startDrag(e) {
             isDragging = true;
-            updateSlider(e);
+            currentSlider = slider;
+            updateSlider(e, currentSlider);
             e.preventDefault();
         }
 
         function stopDrag() {
             isDragging = false;
+            currentSlider = null;
         }
 
         function onMove(e) {
-            if (!isDragging) return;
-            updateSlider(e);
+            if (!isDragging || !currentSlider) return;
+            updateSlider(e, currentSlider);
+            if (e.type.includes('touch')) {
+                e.preventDefault();
+            }
         }
 
         handle.addEventListener('mousedown', startDrag);
         slider.addEventListener('mousedown', startDrag);
         
-        handle.addEventListener('touchstart', startDrag);
-        slider.addEventListener('touchstart', startDrag);
+        handle.addEventListener('touchstart', startDrag, { passive: false });
+        slider.addEventListener('touchstart', startDrag, { passive: false });
 
         document.addEventListener('mousemove', onMove);
-        document.addEventListener('touchmove', onMove);
+        document.addEventListener('touchmove', onMove, { passive: false });
 
         document.addEventListener('mouseup', stopDrag);
         document.addEventListener('touchend', stopDrag);
@@ -204,6 +238,11 @@ function initTestimonialCarousel() {
     const prevBtn = document.querySelector('.testimonials .carousel-btn.prev');
     const nextBtn = document.querySelector('.testimonials .carousel-btn.next');
     const dotsContainer = document.querySelector('.carousel-dots');
+    
+    if (!track || !dotsContainer || !prevBtn || !nextBtn || cards.length === 0) {
+        console.warn('Testimonial carousel elements not found');
+        return;
+    }
     
     let currentSlide = 0;
     const totalSlides = cards.length;
